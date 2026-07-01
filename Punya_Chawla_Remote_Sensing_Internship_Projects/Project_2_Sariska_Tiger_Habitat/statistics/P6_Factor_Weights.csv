@@ -1,0 +1,6 @@
+Habitat Factor,Weight,Weight (%)
+NDVI,0.3,30.0
+Water Proximity,0.25,25.0
+LULC,0.2,20.0
+Human Disturbance,0.15,15.0
+Slope,0.1,10.0

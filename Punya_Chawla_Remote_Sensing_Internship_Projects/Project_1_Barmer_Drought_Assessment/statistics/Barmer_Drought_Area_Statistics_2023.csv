@@ -1,0 +1,5 @@
+system:index,Area_sq_km,Class_Code,Class_Name,Percentage,.geo
+0,193.96905776397043,1,Extreme drought: VCI < 0.2,0.6824444708234148,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,2893.6571946624695,2,Moderate drought: VCI 0.2 - 0.4,10.18080087473934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,8797.144898367618,3,Mild drought: VCI 0.4 - 0.6,30.951137073773776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,16482.149039961463,4,Normal or healthy vegetation: VCI > 0.6,57.989411348774865,"{""type"":""MultiPoint"",""coordinates"":[]}"
